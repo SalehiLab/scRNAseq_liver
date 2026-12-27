@@ -1,0 +1,36 @@
+# R and RStudio local state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Raw inputs, derived objects, private metadata and results
+data/
+data-raw/
+raw_data/
+metadata/
+results/
+plots/
+outputs/
+private/
+*.rds
+*.RDS
+*.h5
+*.h5ad
+*.mtx
+*.mtx.gz
+*.tar
+*.tar.gz
+*.gmt
+*.csv
+*.tsv
+
+# Local configuration and operating-system files
+.Renviron
+.Rprofile
+.env
+renv/library/
+renv/staging/
+Thumbs.db
+.DS_Store
